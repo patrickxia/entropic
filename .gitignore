@@ -1,0 +1,10 @@
+.venv/
+.claude/
+*.mp3
+*.wav
+*.mp4
+*.mkv
+*.transcript.json
+__pycache__/
+vendor/
+x.py
